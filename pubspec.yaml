@@ -1,5 +1,5 @@
 name: logicx_download_manager
- description: Logicx Download Manager By Sohan
+ description: "Logicx Download Manager By Sohan"
 publish_to: 'none'
 version: 1.0.0+1
 environment:
